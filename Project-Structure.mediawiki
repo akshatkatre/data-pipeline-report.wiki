@@ -1,0 +1,30 @@
+tree /f
+
+└───data-pipeline-report-master
+    │   .gitignore
+    │   build.sbt
+    │   README.md
+    │
+    ├───.github
+    │   └───workflows
+    │           scala.yml
+    │
+    ├───project
+    │       assembly.sbt
+    │       build.properties
+    │       scalariform.sbt
+    │
+    └───src
+        ├───main
+        │   └───scala
+        │       └───com
+        │           └───dsti
+        │               └───report
+        │                       CreateReport.scala
+        │
+        └───test
+            ├───resources
+            │       sample.log
+            │
+            └───scala
+                    UnitTest.scala
