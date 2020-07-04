@@ -8,4 +8,4 @@ val df_fil = logAsString.filter(x => x.contains("30/Apr/2016") || x.contains("24
 
 //Export data of sample file
 
-df_fil.coalesce(1).rdd.map(_.toString()).saveAsTextFile("C:\\Users\\aksha\\Downloads\\demo\\sample2")
+df_fil.coalesce(1).rdd.map(_.toString()).saveAsTextFile("C:\\Users\\Downloads\\demo\\sample2")
